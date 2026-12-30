@@ -2,7 +2,7 @@ class Seam < Formula
   desc "Tiny scripting language that borrows its batteries from Python and Node"
   homepage "https://github.com/tedfiedler/seam"
   url "https://github.com/tedfiedler/seam/archive/refs/tags/v0.9.0.tar.gz"
-  sha256 "5c2b8a837b7a235ca9f28bf34bf060d03bcebd2dc59f0068f540f0115a3ab3eb"
+  sha256 "751aa251bedb6757ca0b563a53f6235d7d46c441fb88af37e23c6d22510b7512"
   license "MIT"
   head "https://github.com/tedfiedler/seam.git", branch: "main"
 
